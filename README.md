@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá 👋
 
-<!--
-**PradoJuliana/PradoJuliana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é **Juliana Oliveira Motta Prado**.
 
-Here are some ideas to get you started:
+💻 Estudante de Tecnologia da Informação  
+👩‍💻 GirlTech apaixonada por tecnologia  
+🚀 Aprendendo programação e desenvolvimento
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologias que estou aprendendo
+
+🐍 Python  
+🌐 HTML  
+🎨 CSS  
+
+---
+
+## 📫 Contato
+
+📧 Gmail: motta.juliana480@gmail.com 
+💼 LinkedIn: https://linkedin.com/pradojuliana
+
+---
+
+✨ Este perfil foi criado como parte do meu aprendizado em Tecnologia da Informação.
